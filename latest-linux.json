@@ -1,0 +1,10 @@
+{
+  "version": "1.12.2",
+  "notes": "### Nouveautés\n- Windows 11 et Mac : installateurs de la dernière version.\n- Les mises à jour viennent maintenant de l'adresse GitHub « Laurzya ».\n- Quelques textes « Enregistrer » sont maintenant traduits en anglais et en espagnol.",
+  "notes_en": "### What's new\n- Windows 11 and Mac: installers for the latest version.\n- Updates now come from the “Laurzya” GitHub address.\n- A few “Save” labels are now translated into English and Spanish.",
+  "notes_es": "### Novedades\n- Windows 11 y Mac: instaladores de la última versión.\n- Las actualizaciones vienen ahora de la dirección GitHub «Laurzya».\n- Algunos textos «Guardar» ahora están traducidos al inglés y al español.",
+  "deb": {
+    "file": "1.12.2/laurzya-pdf_1.12.2_amd64.deb",
+    "sha256": "32d8468b28d3d5c5ce7d69752bd87d3ceb2f64449f80b747af401060793a46b0"
+  }
+}
