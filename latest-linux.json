@@ -1,10 +1,10 @@
 {
-  "version": "1.13.0",
-  "notes": "### Nouveautés\n- Onglet Accueil : les outils de la capture marchent directement sur le PDF ouvert (Recadrer, Stylo, Flèche, Cadre, Surligner une zone, Flouter, Numéroter 1, 2, 3, Gomme).\n- Numéroter : chaque clic pose le numéro suivant ; double-clic sur une pastille pour changer son numéro.\n- Carte « Numéroter des étapes » sur l'écran d'accueil.",
-  "notes_en": "### What's new\n- Home tab: the screenshot tools now work directly on the open PDF (Crop, Pen, Arrow, Frame, Highlight an area, Blur, Number 1, 2, 3, Eraser).\n- Number: each click places the next number; double-click a badge to change its number.\n- “Number steps” card on the home screen.",
-  "notes_es": "### Novedades\n- Pestaña Inicio: las herramientas de la captura funcionan directamente en el PDF abierto (Recortar, Bolígrafo, Flecha, Marco, Resaltar una zona, Difuminar, Numerar 1, 2, 3, Borrador).\n- Numerar: cada clic coloca el número siguiente; doble clic en una viñeta para cambiar su número.\n- Tarjeta «Numerar pasos» en la pantalla de inicio.",
+  "version": "1.13.1",
+  "notes": "### Corrections\n- Gomme : il suffit de cliquer ou de glisser sur une annotation pour l'effacer.\n- Re-cliquer sur l'outil actif (ou Échap) revient à « Sélection » : le texte se sélectionne à nouveau et la somme / moyenne s'affiche.",
+  "notes_en": "### Fixes\n- Eraser: just click or drag over an annotation to erase it.\n- Clicking the active tool again (or Esc) goes back to “Selection”: text can be selected again and the sum / average shows.",
+  "notes_es": "### Correcciones\n- Borrador: basta con hacer clic o arrastrar sobre una anotación para borrarla.\n- Volver a hacer clic en la herramienta activa (o Esc) vuelve a «Selección»: el texto se puede seleccionar de nuevo y se muestra la suma / media.",
   "deb": {
-    "file": "1.13.0/laurzya-pdf_1.13.0_amd64.deb",
-    "sha256": "168156f1a22f021ef60ef779b6913df16a0a91cf5b18f8eb6d13509288ddf2ac"
+    "file": "1.13.1/laurzya-pdf_1.13.1_amd64.deb",
+    "sha256": "9c2d4aabe896f921214c5218dbd52c2335602773dff76b83334bc9b7d812dc92"
   }
 }
