@@ -1,10 +1,10 @@
 {
-  "version": "1.13.1",
-  "notes": "### Corrections\n- Gomme : il suffit de cliquer ou de glisser sur une annotation pour l'effacer.\n- Re-cliquer sur l'outil actif (ou Échap) revient à « Sélection » : le texte se sélectionne à nouveau et la somme / moyenne s'affiche.",
-  "notes_en": "### Fixes\n- Eraser: just click or drag over an annotation to erase it.\n- Clicking the active tool again (or Esc) goes back to “Selection”: text can be selected again and the sum / average shows.",
-  "notes_es": "### Correcciones\n- Borrador: basta con hacer clic o arrastrar sobre una anotación para borrarla.\n- Volver a hacer clic en la herramienta activa (o Esc) vuelve a «Selección»: el texto se puede seleccionar de nuevo y se muestra la suma / media.",
+  "version": "1.13.2",
+  "notes": "### Correction\n- Gomme : comme dans la capture, glisser sur le document peint en blanc par-dessus. Un clic sur une annotation ajoutée (numéro, cadre, flèche…) l'efface. Ctrl+Z pour annuler.\n- Pour cacher une information confidentielle, utilisez « Masquer » (effacement définitif).",
+  "notes_en": "### Fix\n- Eraser: as in the screenshot tool, dragging over the document paints white over it. Clicking an added annotation (number, frame, arrow…) erases it. Ctrl+Z to undo.\n- To hide confidential information, use “Redact” (permanent removal).",
+  "notes_es": "### Corrección\n- Borrador: como en la captura, arrastrar sobre el documento pinta de blanco por encima. Un clic en una anotación añadida (número, marco, flecha…) la borra. Ctrl+Z para deshacer.\n- Para ocultar información confidencial, use «Ocultar» (borrado definitivo).",
   "deb": {
-    "file": "1.13.1/laurzya-pdf_1.13.1_amd64.deb",
-    "sha256": "9c2d4aabe896f921214c5218dbd52c2335602773dff76b83334bc9b7d812dc92"
+    "file": "1.13.2/laurzya-pdf_1.13.2_amd64.deb",
+    "sha256": "b6ddc6aeab4963afac136520b7eeb3b23277ce3fda6cbb9628bdaff50e42999f"
   }
 }
