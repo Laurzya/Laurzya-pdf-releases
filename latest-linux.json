@@ -1,0 +1,14 @@
+{
+  "version": "1.13.4",
+  "notes": "### Nouveautés\n- La fenêtre de bienvenue et « À propos » montrent la nouvelle image **Laurzya PDF**.\n- Le paquet pour Fedora est de retour.",
+  "notes_en": "### What's new\n- The welcome window and “About” now show the new **Laurzya PDF** picture.\n- The Fedora package is back.",
+  "notes_es": "### Novedades\n- La ventana de bienvenida y «Acerca de» muestran la nueva imagen **Laurzya PDF**.\n- Vuelve el paquete para Fedora.",
+  "deb": {
+    "file": "1.13.4/laurzya-pdf_1.13.4_amd64.deb",
+    "sha256": "5747f25be1f1491b001b3260d1e889b489b5b68db8c3a7e5e9138be60681f92b"
+  },
+  "rpm": {
+    "file": "1.13.4/laurzya-pdf-1.13.4-1.x86_64.rpm",
+    "sha256": "4319e01f773add100505836348517962a8db9220a19b271b2c903c7c581f702e"
+  }
+}
