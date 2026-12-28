@@ -1,0 +1,14 @@
+{
+  "version": "1.13.5",
+  "notes": "### Nouveautés\n- Les mises à jour se cherchent directement à l'adresse de Laurzya. Rien d'autre ne change.",
+  "notes_en": "### What's new\n- Updates are now fetched directly from Laurzya's address. Nothing else changes.",
+  "notes_es": "### Novedades\n- Las actualizaciones se buscan directamente en la dirección de Laurzya. No cambia nada más.",
+  "deb": {
+    "file": "1.13.5/laurzya-pdf_1.13.5_amd64.deb",
+    "sha256": "c9d6416a2e086922470155920e958c1d531afce7a61ad90fdce3131b0bc4a690"
+  },
+  "rpm": {
+    "file": "1.13.5/laurzya-pdf-1.13.5-1.x86_64.rpm",
+    "sha256": "06a4e32f077271998a4fc953bf25f2398646addd3ae7264e013cb053ab36c256"
+  }
+}
