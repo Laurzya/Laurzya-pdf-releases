@@ -15,6 +15,7 @@ get qpdf qpdf/qpdf v12.4.4 007cd91a12f33407b403da68f8610afaf9eefca5
 for A in arm64 x86_64; do
   I="$W/i-$A"; C="-DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=$A -DCMAKE_SYSTEM_NAME=Darwin -DCMAKE_SYSTEM_PROCESSOR=$A -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0"
   echo "== $A"
+  export PKG_CONFIG_LIBDIR="$I/lib/pkgconfig"   # sinon pkg-config choisit les bibliothèques de Homebrew
   { cmake -S "$W/src/libjpeg-turbo" -B "$W/j-$A" $C -DCMAKE_INSTALL_PREFIX="$I" -DCMAKE_INSTALL_LIBDIR=lib -DENABLE_SHARED=OFF -DWITH_SIMD=OFF -DWITH_TURBOJPEG=OFF
     cmake --build "$W/j-$A" -j4 && cmake --install "$W/j-$A"
     # Chiffrement fourni par qpdf lui-même : ni OpenSSL ni GnuTLS
@@ -25,4 +26,5 @@ done
 B=$(cd "$W/q-arm64" && find . -name qpdf -type f -perm +111 | head -1)
 lipo -create "$W/q-arm64/$B" "$W/q-x86_64/$B" -output "$W/out/bin/qpdf"
 strip -S -x "$W/out/bin/qpdf"; codesign -f -s - "$W/out/bin/qpdf"
+if otool -L "$W/out/bin/qpdf" | grep -E "^\s" | grep -v "/usr/lib/"; then echo "bibliothèque étrangère à macOS"; exit 1; fi
 ls -l "$W/out/bin"; tar cJf "$W/qpdf-mac.tar.xz" -C "$W/out" .; shasum -a 256 "$W/qpdf-mac.tar.xz"
