@@ -1,0 +1,38 @@
+name: qpdf pour Mac
+# Seulement des logiciels libres, compilés depuis leurs sources officielles. Le code de Laurzya PDF n'est pas ici.
+on:
+  push:
+    branches: [ "claude/project-thread-r04o9n" ]
+    paths: [ "outils-mac/*.sh" ]
+permissions: { contents: write }
+jobs:
+  construire:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash outils-mac/construire.sh "$RUNNER_TEMP/w"
+      - uses: actions/upload-artifact@v4
+        with: { name: outils, path: "${{ runner.temp }}/w/qpdf-mac.tar.xz" }
+  essai:
+    needs: construire
+    strategy: { matrix: { os: [ macos-15, macos-15-intel ] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: outils }
+      - run: mkdir o && tar xJf qpdf-mac.tar.xz -C o && bash outils-mac/essai.sh "$PWD/o"
+  deposer:
+    needs: essai
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: outils }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          sha256sum qpdf-mac.tar.xz
+          gh release delete outils-mac --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true
+          gh release create outils-mac --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title "qpdf pour Mac" --notes "Logiciel libre utilisé par Laurzya PDF sur Mac, compilé par outils-mac/construire.sh." qpdf-mac.tar.xz
