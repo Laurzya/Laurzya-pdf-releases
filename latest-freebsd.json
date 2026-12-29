@@ -1,0 +1,10 @@
+{
+  "version": "1.13.5",
+  "notes": "### Nouveautés\n- Laurzya PDF arrive sur FreeBSD.",
+  "notes_en": "### What's new\n- Laurzya PDF is now on FreeBSD.",
+  "notes_es": "### Novedades\n- Laurzya PDF llega a FreeBSD.",
+  "pkg": {
+    "file": "1.13.5/laurzya-pdf-1.13.5-freebsd-amd64.pkg",
+    "sha256": "5d1599eff5ef0e8f1a306063a2242f53e418c0d60b2ae9abf296eda97d983260"
+  }
+}

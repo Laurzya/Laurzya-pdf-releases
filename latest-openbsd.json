@@ -1,0 +1,10 @@
+{
+  "version": "1.13.5",
+  "notes": "### Nouveautés\n- Laurzya PDF arrive sur OpenBSD.",
+  "notes_en": "### What's new\n- Laurzya PDF is now on OpenBSD.",
+  "notes_es": "### Novedades\n- Laurzya PDF llega a OpenBSD.",
+  "tgz": {
+    "file": "1.13.5/laurzya-pdf-1.13.5.tgz",
+    "sha256": "dc6335500092352695e53cb64d7839e843429e78a50b104a76a954fdfa155728"
+  }
+}
