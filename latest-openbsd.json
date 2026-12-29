@@ -1,10 +1,10 @@
 {
-  "version": "1.13.5",
-  "notes": "### Nouveautés\n- Laurzya PDF arrive sur OpenBSD.",
-  "notes_en": "### What's new\n- Laurzya PDF is now on OpenBSD.",
-  "notes_es": "### Novedades\n- Laurzya PDF llega a OpenBSD.",
+  "version": "1.13.6",
+  "notes": "### Corrections\n- La fenêtre ne se fige plus dans une machine virtuelle ou sans carte graphique (défaut du moteur d'affichage d'OpenBSD, contourné).",
+  "notes_en": "### Fixes\n- The window no longer freezes in a virtual machine or without a graphics card (OpenBSD display engine defect, worked around).",
+  "notes_es": "### Correcciones\n- La ventana ya no se bloquea en una máquina virtual o sin tarjeta gráfica (defecto del motor gráfico de OpenBSD, evitado).",
   "tgz": {
-    "file": "1.13.5/laurzya-pdf-1.13.5.tgz",
-    "sha256": "dc6335500092352695e53cb64d7839e843429e78a50b104a76a954fdfa155728"
+    "file": "1.13.6/laurzya-pdf-1.13.6.tgz",
+    "sha256": "e35a3afd973dbf4e525ad4638077f03f8621dcde53e96ecdb70fb963d296c6da"
   }
 }
