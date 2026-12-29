@@ -17,10 +17,10 @@ wget https://raw.githubusercontent.com/Laurzya/Laurzya-pdf-releases/main/laurzya
 sudo dnf install ./laurzya-pdf-latest.x86_64.rpm
 ```
 
-**OpenBSD 8.0**, version 1.13.6 (en root ; garder le nom du fichier)
+**OpenBSD 8.0**, version 1.13.7 (en root ; garder le nom du fichier)
 ```
-ftp https://raw.githubusercontent.com/Laurzya/Laurzya-pdf-releases/main/1.13.6/laurzya-pdf-1.13.6.tgz
-pkg_add -r -D unsigned laurzya-pdf-1.13.6.tgz
+ftp https://raw.githubusercontent.com/Laurzya/Laurzya-pdf-releases/main/1.13.7/laurzya-pdf-1.13.7.tgz
+pkg_add -r -D unsigned laurzya-pdf-1.13.7.tgz
 ```
 
 **FreeBSD 15.1** (en root)

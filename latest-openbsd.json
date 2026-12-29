@@ -1,10 +1,10 @@
 {
-  "version": "1.13.6",
-  "notes": "### Corrections\n- La fenêtre ne se fige plus dans une machine virtuelle ou sans carte graphique (défaut du moteur d'affichage d'OpenBSD, contourné).",
-  "notes_en": "### Fixes\n- The window no longer freezes in a virtual machine or without a graphics card (OpenBSD display engine defect, worked around).",
-  "notes_es": "### Correcciones\n- La ventana ya no se bloquea en una máquina virtual o sin tarjeta gráfica (defecto del motor gráfico de OpenBSD, evitado).",
+  "version": "1.13.7",
+  "notes": "### Corrections\n- Les PDF contenant de grandes images (documents scannés) ne figent plus l'application.",
+  "notes_en": "### Fixes\n- PDF files with large images (scanned documents) no longer freeze the app.",
+  "notes_es": "### Correcciones\n- Los PDF con imágenes grandes (documentos escaneados) ya no bloquean la aplicación.",
   "tgz": {
-    "file": "1.13.6/laurzya-pdf-1.13.6.tgz",
-    "sha256": "e35a3afd973dbf4e525ad4638077f03f8621dcde53e96ecdb70fb963d296c6da"
+    "file": "1.13.7/laurzya-pdf-1.13.7.tgz",
+    "sha256": "63583e41a1655c5b87fdfd09251eb89283f03aecc2cf96947d115c8bef0aa98c"
   }
 }
